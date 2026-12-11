@@ -454,6 +454,17 @@
         "url": "https://www.spaceship.com/",
         "bg": "#ffffff"
       }
+    },
+    {
+      "id": "3iz79va777",
+      "name": "Kimi",
+      "url": "https://www.kimi.com/",
+      "cat": "AI Assistants",
+      "icon": {
+        "type": "favicon",
+        "url": "https://www.kimi.com/",
+        "bg": "#ffffff"
+      }
     }
   ],
   "favs": [
@@ -462,5 +473,5 @@
     "58p7mm7m3j",
     "6elkwdyn55"
   ],
-  "updated": 1795615315151
+  "updated": 1797003998324
 }
